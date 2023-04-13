@@ -1,1 +1,1 @@
-Git checkout to `plugins.local/cdm_nosnap`
+Git checkout to `plugins.local/cdm_no_move_on_expand`
